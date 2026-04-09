@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bouncing Ball</title>
+<style>
+body {
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: #00f5ff;
+overflow: hidden;
+}
+.ball {
+width: 80px;
+height: 80px;
+background-color: #ff7aa2;
+border-radius: 50%;
+animation: bounce 1s ease-in-out infinite alternate;
+}
+@keyframes bounce {
+from {
+transform: translateY(0);
+}
+to {
+transform: translateY(-150px);
+}
+}
+</style>
+</head>
+<body>
+<div class="ball"></div>
+</body>
+</html>

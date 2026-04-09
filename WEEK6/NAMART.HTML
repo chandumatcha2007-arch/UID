@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Store</title>
+
+<style>
+body{
+    background-image: url("https://i.pinimg.com/1200x/78/59/98/78599875d4a19601f1d88556fedecff2.jpg");
+    background-repeat: repeat;
+    background-size: cover;
+    margin:0;
+}
+
+/* GRID LAYOUT */
+.Content{
+    display:grid;
+    grid-template-rows: auto auto auto auto;
+    grid-template-columns: 200px auto;
+    grid-template-areas:
+        "header header"
+        "sale sale"
+        "sider products"
+        "footer footer";
+    gap:20px;
+    padding:20px;
+}
+
+/* HEADER */
+.header{
+    grid-area: header;
+    background-color: lavender;
+    color: mediumvioletred;
+    padding:20px;
+    text-align:center;
+    font-family: Cambria, Georgia, serif;
+    font-size: x-large;
+    border:3px solid rgb(141,74,141);
+}
+
+/* SALE */
+.sale{
+    grid-area: sale;
+    background-color: lightpink;
+    color: rgb(66,3,43);
+    padding:20px;
+    text-align:center;
+    font-size: large;
+    border:3px solid rgb(104,36,104);
+}
+
+/* SIDEBAR */
+.sider{
+    grid-area: sider;
+    background-color: mintcream;
+    color: indigo;
+    padding:20px;
+    text-align:center;
+    border:3px solid rosybrown;
+}
+
+.sider h3{
+    color: darkmagenta;
+}
+
+/* PRODUCTS */
+.products{
+    grid-area: products;
+    background-color: lavenderblush;
+    padding:20px;
+    border:3px solid lightcoral;
+}
+
+/* PRODUCT GRID */
+.jar{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:20px;
+}
+
+.item{
+    text-align:center;
+    font-size: large;
+    font-family: Georgia, serif;
+    color: darkmagenta;
+    border:3px solid thistle;
+    padding:10px;
+}
+
+/* BUTTON */
+button{
+    cursor:pointer;
+    background-color: lightcoral;
+    padding:8px;
+    border:none;
+}
+
+button:hover{
+    background-color: lightpink;
+}
+
+/* FOOTER */
+.footer{
+    grid-area: footer;
+    background-color: mistyrose;
+    color: purple;
+    padding:20px;
+    text-align:center;
+    border:3px solid palevioletred;
+}
+</style>
+</head>
+
+<body>
+
+<div class="Content">
+
+<!-- HEADER -->
+<div class="header">
+    <img src="https://i.pinimg.com/736x/4f/c8/33/4fc833a1610d8d04b1dc27b55f18c12.jpg" width="250" height="150" align="left" style="border-radius:5px;">
+    <img src="https://i.pinimg.com/1200x/b2/9c/79/b29c79e9759ee0e73ac7c42e09176dd4.jpg" width="250" height="150" align="right" style="border-radius:5px;">
+    <h2>MegaMart Online</h2>
+    <p>"Your wallet's best friend."</p>
+</div>
+
+<!-- SALE -->
+<div class="sale">
+    Why pay more when the best deal is right here?<br>
+    Your smart shopping moment is here: 50-60% savings on every pick!
+</div>
+
+<!-- SIDEBAR -->
+<div class="sider">
+    <h3>Dashboard</h3>
+    <ul>
+        <li>Electronics</li>
+        <li>Clothing</li>
+        <li>Home Appliances</li>
+        <li>Books</li>
+    </ul>
+</div>
+
+<!-- PRODUCTS -->
+<div class="products">
+<div class="jar">
+
+<!-- BREAKING INDIA BOOK -->
+<div class="item">
+    <img src="INDIA.jpg" width="150">
+    <h3>Breaking India</h3>
+    <p>₹1600</p>
+    <p><strong>Author:</strong> Nair IAS</p>
+    <p>Insights into socio-political landscape of India</p>
+    <a href="https://www.amazon.in/Breaking-India-Interventions-Dravidian-Faultlines-ebook/dp/B004WF4K5K" target="_blank">
+        <button>View / Buy</button>
+    </a>
+</div>
+
+<!-- ANIMALIA BOOK -->
+<div class="item">
+    <img src="police.jpg" width="150">
+    <h3>The Story of Animalia</h3>
+    <p>₹399</p>
+    <p>Explore the fascinating world of animals</p>
+    <a href="https://www.amazon.in/Stepping-Beyond-Khaki-Revelations-Real-Life-ebook/dp/B08PPGHX6R" target="_blank">
+        <button>View / Buy</button>
+    </a>
+</div>
+
+<!-- STUDY LAMP -->
+<div class="item">
+    <img src="https://i.pinimg.com/736x/d3/0d/b9/d30db9d28c19256e7d16a59597879fc7.jpg" width="200">
+    <h3>Study Lamp</h3>
+    <p>₹1,299</p>
+    <p>Rechargeable & adjustable</p>
+    <button>Add to Cart</button>
+</div>
+
+<!-- SNEAKERS -->
+<div class="item">
+    <img src="https://th.bing.com/th/id/OIP.L689_Ide7CPKARgR_9F3MgHaHa" width="200">
+    <h3>Campus Sneakers</h3>
+    <p>₹2,599</p>
+    <p>All sizes available</p>
+    <button>Add to Cart</button>
+</div>
+
+</div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <img src="https://i.pinimg.com/1200x/1a/20/20/1a2020fbfa98174564065744485200e3.jpg" width="250" align="right" style="border-radius:5px;">
+    
+    <h3>MegaMart Online - Your Trusted Shopping Partner</h3>
+    
+    <p style="text-align:left;">
+        Customer Support:<br>
+        Phone: 040-258-8547<br>
+        Email: support@megamart.com
+    </p>
+
+    <p style="text-align:right;">
+        Safe, Secure, Smart Shopping<br>
+        Payment: Visa, Mastercard, UPI, PayPal<br>
+        © 2026 MegaMart Online
+    </p>
+</div>
+
+</div>
+
+</body>
+</html>
